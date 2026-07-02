@@ -1,0 +1,12 @@
+/target
+
+# Test artifacts
+*.hexpat
+*.hexproj
+*.svg
+*.json
+exports/
+samples/
+
+# Local agent instructions, not part of the published crate
+CLAUDE.md

@@ -1,0 +1,23 @@
+[package]
+name = "thm-reader"
+version = "0.1.0"
+edition = "2021"
+license = "MPL-2.0"
+
+[lib]
+name = "thm_reader"
+path = "src/lib.rs"
+
+[[bin]]
+name = "thm-reader"
+path = "src/main.rs"
+
+[dependencies]
+binrw = "0.15"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+clap = { version = "4.6.0", features = ["derive"] }
+
+[dev-dependencies]
+hex-literal = "0.4"
+approx = "0.5.1"
